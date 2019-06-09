@@ -12,4 +12,4 @@ dependencies {
 }
 ```
 
-[<< Prevoius](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Home) | [Next >>](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Basic-usage)
+[<< prevoius](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Home) | [next >>](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Basic-usage)
