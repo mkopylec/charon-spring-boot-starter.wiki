@@ -28,3 +28,5 @@ class CustomInterceptor implements RequestForwardingInterceptor {
     ...
 }
 ```
+
+[<< previous](https://github.com/mkopylec/charon-spring-boot-starter/wiki/HTTP-client) | [next >>](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Examples)
