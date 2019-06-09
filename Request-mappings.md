@@ -22,3 +22,5 @@ class CharonConfiguration {
 ```
 More things can be configured for request mapping.
 See further documentation for more details.
+
+[<< previous](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Basic-usage) | [next >>](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Configuration-basics)
