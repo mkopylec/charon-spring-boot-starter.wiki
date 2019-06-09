@@ -9,9 +9,9 @@
 [Request forwarding interceptors](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors):
 >[Request server name rewriter](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors#request-server-name-rewriter)\
 >[Regex request path rewriter](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors#regex-request-path-rewriter)\
-&nbsp;&nbsp;&nbsp;&nbsp;[Circuit breaker](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors#circuit-breaker)\
-&nbsp;&nbsp;&nbsp;&nbsp;[Rate limiter](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors#rate-limiter)\
-&nbsp;&nbsp;&nbsp;&nbsp;[Retryer](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors#retryer)\
+>[Circuit breaker](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors#circuit-breaker)\
+>[Rate limiter](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors#rate-limiter)\
+>[Retryer](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors#retryer)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Latency meter](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors#latency-meter)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Asynchronous forwarder](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors#asynchronous-forwarder)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Root path response cookies rewriter](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors#root-path-response-cookies-rewriter)\
