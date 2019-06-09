@@ -36,6 +36,9 @@
 >[Forwarding logger](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors#forwarding-logger)
 >
 >[Custom request forwarding interceptor](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors#custom-request-forwarding-interceptor)
-[HTTP client](https://github.com/mkopylec/charon-spring-boot-starter/wiki/HTTP-client)\
-[Custom configuration](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Custom-configuration)\
+
+[HTTP client](https://github.com/mkopylec/charon-spring-boot-starter/wiki/HTTP-client)
+
+[Custom configuration](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Custom-configuration)
+
 [Examples](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Examples)
