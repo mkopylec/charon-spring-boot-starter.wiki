@@ -22,3 +22,5 @@ class CharonConfiguration {
 }
 ```
 then requests handled by `mapping 1` mapping wil be forwarded to _http://host1:8080_ but those handled by `mapping 2` mapping will be forwarded to _http://host2:8081_.
+
+[<< previous](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-mappings) | [next >>](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors)
