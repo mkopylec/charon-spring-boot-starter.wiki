@@ -11,3 +11,5 @@ dependencies {
     compile group: 'com.github.mkopylec', name: 'charon-spring-webflux', version: '4.0.0'
 }
 ```
+
+[<< Prevoius](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Home) [Next >>](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Basic-usage)
