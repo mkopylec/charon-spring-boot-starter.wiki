@@ -21,4 +21,4 @@ class CharonConfiguration {
 }
 ```
 More things can be configured for request mapping.
-See the documentation below for more details.
+See further documentation for more details.
