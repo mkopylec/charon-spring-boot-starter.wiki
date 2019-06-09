@@ -1,8 +1,12 @@
-[Installation](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Installation)\
-[Basic usage](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Basic-usage)\
-[Request mappings](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-mappings)\
-[Configuration basics](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Configuration-basics)\
-[Request forwarding interceptors](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors):\
+[Installation](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Installation)
+
+[Basic usage](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Basic-usage)
+
+[Request mappings](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-mappings)
+
+[Configuration basics](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Configuration-basics)
+
+[Request forwarding interceptors](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors):
 >[Request server name rewriter](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors#request-server-name-rewriter)\
 >[Regex request path rewriter](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors#regex-request-path-rewriter)\
 &nbsp;&nbsp;&nbsp;&nbsp;[Circuit breaker](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors#circuit-breaker)\
