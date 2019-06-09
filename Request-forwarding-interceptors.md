@@ -378,3 +378,5 @@ class CharonConfiguration {
     }
 }
 ```
+
+[<< previous](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Configuration-basics) | [next >>](https://github.com/mkopylec/charon-spring-boot-starter/wiki/HTTP-client)
