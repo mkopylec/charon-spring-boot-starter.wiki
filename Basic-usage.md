@@ -26,3 +26,5 @@ class CharonConfiguration {
 }
 ```
 When an application is configured like above then every incoming request will be forwarded to _http://host1:8080_ or _http://host2:8081_.
+
+[<< previous](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Installation) | [next >>](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-mappings)
