@@ -1,6 +1,6 @@
 Request mapping is a configuration that defines which and how incoming requests will be forwarded.
 Multiple request mappings can be added.
-The above configuration will use request mapping named `all requests mapping` to forward incoming requests.
+The configuration from previous section will use request mapping named `all requests mapping` to forward incoming requests.
 Every request mapping must be named.
 The request mapping which will handle the incoming request is chosen by a regular expression that defines incoming request paths.
 If path regular expression is not set then the configured request mapping will handle all incoming requests.
