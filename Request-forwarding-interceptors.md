@@ -14,10 +14,10 @@ class CharonConfiguration {
     CharonConfigurer charonConfigurer() {
         return charonConfiguration()
                 .set(<interceptor>)
-                .unset(<interceptor order>)
+                .unset(<interceptor type>)
                 .add(requestMapping("mapping name")
                         .set(<interceptor>)
-                        .unset(<interceptor order>));
+                        .unset(<interceptor type>));
     }
 }
 ```
