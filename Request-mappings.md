@@ -16,7 +16,7 @@ class CharonConfiguration {
     CharonConfigurer charonConfigurer() {
         return charonConfiguration()
                 .add(requestMapping("mapping name")
-                        .pathRegex("/.*"));
+                        .pathRegex("/path/.*"));
     }
 }
 ```
