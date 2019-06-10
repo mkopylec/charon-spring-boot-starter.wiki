@@ -22,7 +22,7 @@ class CharonConfiguration {
 }
 ```
 For the above configuration, if the incoming request's path is _/path/sub-path_ then it will be handled by `mapping name` request mapping.
-But if the incoming request's path is _/some-other-path_ then it will be handled locally by the application, for example a Spring `@Controller` if any is defined.
+But if the incoming request's path is _/some-other-path_ then it will be handled locally by the application, for example by a Spring `@Controller` if any exists.
 More things can be configured for request mapping.
 See further documentation for more details.
 
