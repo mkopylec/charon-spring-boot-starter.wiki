@@ -21,7 +21,7 @@ class CharonConfiguration {
     }
 }
 ```
-An interceptor can be overwritten by setting an interceptor which has the same order.
+An interceptor can be overwritten by setting an interceptor of the same order.
 Charon contains the following request forwarding interceptors:
 
 ### Request server name rewriter
