@@ -16,7 +16,8 @@ class CharonConfiguration {
         return charonConfiguration()
                 .set(restTemplate()
                         .set(timeout().connection(ofMillis(100)).read(ofMillis(1000)).write(ofMillis(500)))
-                        .set(okClientHttpRequestFactoryCreator()));
+                        .set(okClientHttpRequestFactoryCreator())
+                        .set(<interceptors>));
     }
 }
 ```
@@ -38,7 +39,8 @@ class CharonConfiguration {
         return charonConfiguration()
                 .set(webClient()
                         .set(timeout().connection(ofMillis(100)).read(ofMillis(1000)).write(ofMillis(500)))
-                        .set(reactorClientHttpConnectorCreator()));
+                        .set(reactorClientHttpConnectorCreator())
+                        .set(<interceptors>)));
     }
 }
 ```
