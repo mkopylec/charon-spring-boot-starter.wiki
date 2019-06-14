@@ -2,6 +2,7 @@ Most of the Charon's features are represented by request forwarding interceptors
 An interceptor allows to modify outgoing requests and incoming responses.
 Every interceptor has an order that defines when the particular interceptor will be invoked.
 Some of the interceptors are added to Charon's configuration by default, some can be added manually.
+Custom interceptors can also be created.
 Interceptors can be freely set and unset globally and per request mapping:
 ```java
 import static com.github.mkopylec.charon.configuration.CharonConfigurer.charonConfiguration;
