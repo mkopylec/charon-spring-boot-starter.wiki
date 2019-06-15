@@ -45,4 +45,4 @@ class CharonConfiguration {
 }
 ```
 
-[<< previous](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors) | [next >>](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Custom-configuration)
+[<< previous](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors) | [next >>](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Examples)
