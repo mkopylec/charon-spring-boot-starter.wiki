@@ -19,6 +19,8 @@
 >
 >[Latency meter](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors#latency-meter)
 >
+>[Rate meter](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors#rate-meter)
+>
 >[Asynchronous forwarder](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors#asynchronous-forwarder)
 >
 >[Root path response cookies rewriter](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors#root-path-response-cookies-rewriter)
