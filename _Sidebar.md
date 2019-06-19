@@ -5,6 +5,7 @@
 [Request mappings](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-mappings)
 
 [Configuration basics](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Configuration-basics)
+>[Multiple Spring Boot profiles](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Configuration-basics#multiple-spring-boot-profiles)
 
 [Request forwarding interceptors](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors)
 >[Request server name rewriter](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors#request-server-name-rewriter)
