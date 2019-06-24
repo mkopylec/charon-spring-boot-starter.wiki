@@ -44,10 +44,10 @@ class ReverseProxyConfiguration {
     CharonConfigurer productionCharonConfigurer() {
         return charonConfigurer()
                 .set(requestServerNameRewriter().outgoingServers("example-prod.com")) // Replaced server name rewriter
-                .add(requestMapping("mapping prod")) // New request mapping
-                .add(requestMapping("mapping 1") // Replaced request mapping
+                .add(requestMapping("mapping prod")) // New mapping
+                .add(requestMapping("mapping 1") // Replaced mapping
                         .set(requestServerNameRewriter().outgoingServers("example-prod-1.com")))
-                .update("mapping 2", configurer -> configurer // Updated request mapping
+                .update("mapping 2", configurer -> configurer // Updated mapping
                         .set(requestServerNameRewriter().outgoingServers("example-prod-2.com")));
     }
 
