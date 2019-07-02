@@ -212,6 +212,54 @@ class CharonConfiguration {
 }
 ```
 
+### Basic authenticator
+**Description:** Secures request forwarding with basic authentication.
+Authentication is done using 'Authorization' incoming request's header.
+If the authentication fails a HTTP 401 unathorized response is returned.
+A user validator must be set in order to validate incoming request's credentials.
+There is build-in in-memory user validator that can be configured.
+To add users to it use `InMemoryUserValidatorConfigurer.validUser(...) method.\
+**Set by default:** No\
+**Configuration API and defaults:**
+```java
+import static com.github.mkopylec.charon.configuration.CharonConfigurer.charonConfiguration;
+import static com.github.mkopylec.charon.forwarding.interceptors.security.BasicAuthenticatorConfigurer.basicAuthenticator;
+
+@Configuration
+class CharonConfiguration {
+
+    @Bean
+    CharonConfigurer charonConfigurer() {
+        return charonConfiguration()
+                .set(basicAuthenticator().userValidator(null));
+    }
+}
+```
+
+### Bearer authenticator
+**Description:** Secures request forwarding with bearer authentication.
+Authentication is done using 'Authorization' incoming request's header.
+If the authentication fails a HTTP 401 unathorized response is returned.
+A token validator must be set in order to validate incoming request's credentials.
+There is build-in in-memory token validator that can be configured.
+To add users to it use `InMemoryTokenValidatorConfigurer.validTokens(...) method.\
+**Set by default:** No\
+**Configuration API and defaults:**
+```java
+import static com.github.mkopylec.charon.configuration.CharonConfigurer.charonConfiguration;
+import static com.github.mkopylec.charon.forwarding.interceptors.security.BearerAuthenticatorConfigurer.bearerAuthenticator;
+
+@Configuration
+class CharonConfiguration {
+
+    @Bean
+    CharonConfigurer charonConfigurer() {
+        return charonConfiguration()
+                .set(bearerAuthenticator().tokenValidator(null));
+    }
+}
+```
+
 ### Root path response cookies rewriter
 **Description:** Rewrites incoming response's cookies by setting their path to _/_.\
 **Set by default:** Yes\
