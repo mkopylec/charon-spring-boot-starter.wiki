@@ -24,6 +24,10 @@
 >
 >[Asynchronous forwarder](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors#asynchronous-forwarder)
 >
+>[Basic authenticator](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors#basic-authenticator)
+>
+>[Bearer authenticator](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors#bearer-authenticator)
+>
 >[Root path response cookies rewriter](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors#root-path-response-cookies-rewriter)
 >
 >[Removing response cookies rewriter](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors#removing-response-cookies-rewriter)
