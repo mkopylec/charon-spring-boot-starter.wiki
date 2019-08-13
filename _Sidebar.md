@@ -5,6 +5,8 @@
 [Request mappings](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-mappings)
 
 [Configuration basics](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Configuration-basics)
+>[Filter's order](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Configuration-basics#filters-order)
+>
 >[Multiple Spring Boot profiles](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Configuration-basics#multiple-spring-boot-profiles)
 
 [Request forwarding interceptors](https://github.com/mkopylec/charon-spring-boot-starter/wiki/Request-forwarding-interceptors)
