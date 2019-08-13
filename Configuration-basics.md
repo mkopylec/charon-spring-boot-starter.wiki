@@ -23,6 +23,24 @@ class CharonConfiguration {
 ```
 then requests handled by `mapping 1` mapping will be forwarded to _http://host1:8080_ but those handled by `mapping 2` mapping will be forwarded to _http://host2:8081_.
 
+### Filter's order
+Charon uses a servlet or a web filter to its job.
+By default the filter is invoked before any other filter in the application.
+The order of the filter is configurable:
+```java
+import static com.github.mkopylec.charon.configuration.CharonConfigurer.charonConfiguration;
+
+@Configuration
+class CharonConfiguration {
+
+    @Bean
+    CharonConfigurer charonConfigurer() {
+        return charonConfiguration()
+            .filterOrder(<int>);
+    }
+}
+```
+
 ### Multiple Spring Boot profiles
 To create a different configuration for a different [Spring Boot profile](https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-profiles.html) a common configuration can be extracted and then adjusted to the profile:
 ```java
@@ -31,7 +49,7 @@ import static com.github.mkopylec.charon.configuration.RequestMappingConfigurer.
 import static com.github.mkopylec.charon.forwarding.interceptors.rewrite.RequestServerNameRewriterConfigurer.requestServerNameRewriter;
 
 @Configuration
-class ReverseProxyConfiguration {
+class CharonConfiguration {
 
     @Profile("default")
     @Bean("charonConfigurer")
