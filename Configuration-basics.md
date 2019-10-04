@@ -24,7 +24,7 @@ class CharonConfiguration {
 then requests handled by `mapping 1` mapping will be forwarded to _http://host1:8080_ but those handled by `mapping 2` mapping will be forwarded to _http://host2:8081_.
 
 ### Filter's order
-Charon uses a servlet (in the WebMVC module) or a web filter (in the WebFlux module) to do its job.
+Charon uses a servlet (in the WebMVC module) or a web (in the WebFlux module) filter to do its job.
 By default the filter is invoked before any other filter in the application.
 The order of the filter is configurable:
 ```java
