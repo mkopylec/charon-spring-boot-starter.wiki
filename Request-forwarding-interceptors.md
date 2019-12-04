@@ -242,7 +242,7 @@ Authentication is done using 'Authorization' incoming request's header.
 If the authentication fails an HTTP 401 unathorized response is returned.
 A token validator must be set in order to validate incoming request's credentials.
 There is a build-in in-memory token validator that can be configured.
-To add users to it use `InMemoryTokenValidatorConfigurer#validTokens(...)` method.\
+To add tokens to it use `InMemoryTokenValidatorConfigurer#validTokens(...)` method.\
 **Set by default:** No\
 **Configuration API and defaults:**
 ```java
