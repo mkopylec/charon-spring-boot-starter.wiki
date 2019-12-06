@@ -143,7 +143,7 @@ class CharonConfiguration {
     CharonConfigurer charonConfigurer() {
         return charonConfiguration()
                 .set(retryer()
-                        .configuration(custom().waitDuration(ofMillis(10)).retryOnResult(result -> ((HttpResponse) result).getStatusCode().is5xxServerError()).retryOnException(throwable -> true))
+                        .configuration(custom().waitDuration(ofMillis(10)).retryOnResult(response -> response.getStatusCode().is5xxServerError()).retryOnException(throwable -> true))
                         .meterRegistry(null));
     }
 }
