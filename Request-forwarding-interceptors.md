@@ -77,7 +77,7 @@ class CharonConfiguration {
 
 ### Circuit breaker
 **Description:** Applies a [circuit breaker](https://en.wikipedia.org/wiki/Circuit_breaker) design pattern to request forwarding process.
-Check [here](https://resilience4j.github.io/resilience4j/#_circuitbreaker) for detailed information about circuit breaker configuration.
+Check [here](https://resilience4j.readme.io/docs/circuitbreaker) for detailed information about circuit breaker configuration.
 Optionally a fallback can be configured. The fallback is executed when a circuit breaker is not closed.
 Charon will collect circuit breaker's metrics if a `MeterRegistry` is provided to the circuit breaker's configuration.\
 **Set by default:** No\
@@ -103,7 +103,7 @@ class CharonConfiguration {
 
 ### Rate limiter
 **Description:** Applies [rate limiting](https://en.wikipedia.org/wiki/Rate_limiting) to request forwarding process.
-Check [here](https://resilience4j.github.io/resilience4j/#_ratelimiter) for detailed information about rate limiter configuration.
+Check [here](https://resilience4j.readme.io/docs/ratelimiter) for detailed information about rate limiter configuration.
 Charon will collect rate limiter's metrics if a `MeterRegistry` is provided to the rate limiter's configuration.\
 **Set by default:** No\
 **Configuration API and defaults:**
@@ -127,7 +127,7 @@ class CharonConfiguration {
 
 ### Retryer
 **Description:** Retries request forwarding process under the configured circumstances.
-Check [here](https://resilience4j.github.io/resilience4j/#_retry) for detailed information about retryer configuration.
+Check [here](https://resilience4j.readme.io/docs/retry) for detailed information about retryer configuration.
 Charon will collect retryer's metrics if a `MeterRegistry` is provided to the retryer's configuration.\
 **Set by default:** No\
 **Configuration API and defaults:**
