@@ -2,13 +2,13 @@ Charon is published on [Maven Central](https://search.maven.org/search?q=mkopyle
 WebMVC module:
 ```gradle
 dependencies {
-    compile group: 'com.github.mkopylec', name: 'charon-spring-webmvc', version: '4.7.0'
+    compile group: 'com.github.mkopylec', name: 'charon-spring-webmvc', version: '4.8.0'
 }
 ```
 WebFlux module:
 ```gradle
 dependencies {
-    compile group: 'com.github.mkopylec', name: 'charon-spring-webflux', version: '4.7.0'
+    compile group: 'com.github.mkopylec', name: 'charon-spring-webflux', version: '4.8.0'
 }
 ```
 
