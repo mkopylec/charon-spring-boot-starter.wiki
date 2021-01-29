@@ -94,7 +94,7 @@ class CharonConfiguration {
     CharonConfigurer charonConfigurer() {
         return charonConfiguration()
                 .set(circuitBreaker()
-                        .configuration(custom().recordExceptions(Throwable.class))
+                        .configuration(custom().recordResult(response -> response.statusCode().is5xxServerError()).recordExceptions(Throwable.class))
                         .fallback(null)
                         .meterRegistry(null));
     }
@@ -143,7 +143,7 @@ class CharonConfiguration {
     CharonConfigurer charonConfigurer() {
         return charonConfiguration()
                 .set(retryer()
-                        .configuration(custom().waitDuration(ZERO).retryOnResult(response -> response.getStatusCode().is5xxServerError()).retryOnException(throwable -> true))
+                        .configuration(custom().waitDuration(ZERO).retryOnResult(response -> response.getStatusCode().is5xxServerError()).retryExceptions(Throwable.class))
                         .meterRegistry(null));
     }
 }
