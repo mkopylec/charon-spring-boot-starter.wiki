@@ -1,6 +1,6 @@
 The WebMVC module uses `RestTemplate` to forward requests.
 Its timeouts and underlying HTTP client can be configured.
-To add a different HTTP client `ClientHttpRequestFactoryCreator` needs to be implemented and `ClientHttpRequestFactoryCreatorConfigurer` extended.
+To set a different HTTP client `ClientHttpRequestFactoryCreator` needs to be implemented and `ClientHttpRequestFactoryCreatorConfigurer` extended.
 The default `RestTemplate` configuration looks like below:
 ```java
 import static com.github.mkopylec.charon.configuration.CharonConfigurer.charonConfiguration;
@@ -25,7 +25,7 @@ class CharonConfiguration {
 ```
 The WebFlux module uses `WebClient` to forward requests.
 Its timeouts and underlying HTTP client can be configured.
-To add a different HTTP client `ClientHttpConnectorCreator` needs to be implemented and `ClientHttpConnectorCreatorConfigurer` extended.
+To set a different HTTP client `ClientHttpConnectorCreator` needs to be implemented and `ClientHttpConnectorCreatorConfigurer` extended.
 The default `WebClient` configuration looks like below:
 ```java
 import static com.github.mkopylec.charon.configuration.CharonConfigurer.charonConfiguration;
