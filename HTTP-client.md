@@ -19,7 +19,7 @@ class CharonConfiguration {
                         .set(okClientHttpRequestFactoryCreator().httpClient(new Builder()
                                 .followRedirects(false)
                                 .followSslRedirects(false)))
-                        .set(<interceptors>));
+                        .set(List<ClientHttpRequestInterceptor>));
     }
 }
 ```
@@ -43,7 +43,8 @@ class CharonConfiguration {
                         .set(timeout().connection(ofMillis(100)).read(ofMillis(1000)).write(ofMillis(500)))
                         .set(reactorClientHttpConnectorCreator().httpClient(create()
                                 .followRedirect(false)))
-                        .set(<interceptors>)));
+                        .set(List<ExchangeFilterFunction>)
+                        .set(ExchangeStrategies));
     }
 }
 ```
