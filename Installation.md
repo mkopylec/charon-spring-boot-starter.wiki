@@ -1,4 +1,4 @@
-Charon is published on [Maven Central](https://search.maven.org/search?q=mkopylec%20charon) repository.\
+Charon is published on [Maven Central](https://central.sonatype.com/search?q=mkopylec+charon+web&smo=true) repository.\
 WebMVC module:
 ```gradle
 dependencies {
